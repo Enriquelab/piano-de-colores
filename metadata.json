@@ -1,0 +1,6 @@
+{
+  "name": "Teclado Musical — Sala de Máquinas",
+  "description": "Teclado musical educativo profesional con sistema pedagógico de 7 colores, motor Web Audio de estudio, metrónomo de precisión, escalas y acordes. Sala de Máquinas · Enrique Labariega Academy · MamaSofi Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
